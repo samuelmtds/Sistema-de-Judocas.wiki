@@ -1,7 +1,7 @@
-Especificação de requisitos
-Diagrama de classe
-Modelo de domínio
-Diagrama de comunicação(ou colaboração)
-Diagrama de casos de uso
+"Especificação de requisitos":https://github.com/samuelmtds/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos
+"Diagrama de classe":https://github.com/samuelmtds/Sistema-de-Judocas/wiki/Diagrama-de-classe
+"Modelo de domínio":https://github.com/samuelmtds/Sistema-de-Judocas/wiki/Modelo-de-dom%C3%ADnio
+"Diagrama de comunicação(ou colaboração)":https://github.com/samuelmtds/Sistema-de-Judocas/wiki/Diagrama-de-comunica%C3%A7%C3%A3o(ou-colabora%C3%A7%C3%A3o)
+"Diagrama de casos de uso":https://github.com/samuelmtds/Sistema-de-Judocas/wiki/Diagrama-de-casos-de-uso
 Formulário de casos de uso
 Apresentação
