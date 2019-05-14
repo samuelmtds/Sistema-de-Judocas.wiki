@@ -1,66 +1,264 @@
 <h3><b>1.Introdução</b></h3>
-1.1 Propósito 
+<b>1.1 Propósito </b>
 Este documento define os requisitos específicos para o Sistema para a Federação Piauiense de Judô e detalha as especificações das funcionalidades, capacidades, atributos críticos e outras características do sistema proposto. 
-1.2 Escopo 
+
+<b>1.2 Escopo</b>
 O Sistema proposto irá ajudar na parte administrativa da Federação Piauiense de Judô (FPIJ), sendo responsável por manter dados cadastrais de alunos e professores filiados à mesma, bem como das entidades e outras entidades que oferecem prática de Judô no estado do Piauí. Será responsável também por gerenciar e emitir a carteira de filiado da Federação. 
 Atualmente a FPIJ já utiliza um pequeno banco de dados desenvolvido com a tecnologia Microsoft Access que armazena do registro dos filiados da federação. Este projeto visa realizar uma remodelagem do sistema existente e a migração dos dados já existentes, minimizando a inconsistência e a redundância de dados do sistema atual.
-1.3 Stakeholders Principais
+
+<b>1.3 Stakeholders Principais</b>
 Durante as entrevistas foram encontrados os seguintes Stakeholders: 
 • Presidente da Federação Piauiense de Judô;
 • Secretário da Federação Piauiense de Judô;
 • Os atletas e professores filiados à Federação;
-<pre><code>
-1.4 Acrônimos e Abreviações
-|Acrônimos/Abreviação          |Termo Expandido|
-|:---------------------------:|:-----------------------------------:|
-|FPIJ                         |Federação Piauiense de Judô do Piauí |
-|SGBD                         |Sistema Gerenciador de Banco de Dados|
-|RF                           |Requisito Funcional                  |
-|Banco de Dados Embarcado     |Banco de dados embutido na aplicação, sem a necessidade de uma instalação à parte|
-</code></pre>
 
-<a href="https://imgur.com/eioPS0I"><img src="https://i.imgur.com/eioPS0I.png" title="source: imgur.com" /></a>
-
+<table>
+         <b>1.4 Acrônimos e Abreviações</b>
+<tr>
+        <th><b>Acrônimos/Abreviação</b></th>
+        <th><b>Termo Expandido</b></th>
+</tr>
+<tr>
+        <th>FPIJ</th>
+        <th>Federação Piauiense de Judô do Piauí</th>
+</tr>
+<tr>
+        <th>SGBD</th>
+        <th>Sistema Gerenciador de Banco de Dados</th>
+</tr>
+<tr>
+        <th>RF</th>
+        <th>Requisito Funcional</th>
+</tr>
+<tr>
+        <th>RNF</th>
+        <th>Requisito Não Funcional</th>
+</tr>
+<tr>
+        <th>Banco de Dados Embarcado</th>
+        <th>Banco de dados embutido na aplicação, sem a necessidade de uma instalação à parte</th>
+</tr>
+<tr>
+        <th>GUI</th>
+        <th>Interface Gráfica de Usuário (Graphic User Interface)</th>
+</tr>
+</table>
 <h3><b>2. RESTRIÇÕES</b></h3>
-2.1 Restrições de Equipe e Processo de Desenvolvimento 
+<b>2.1 Restrições de Equipe e Processo de Desenvolvimento</b> 
 Uma restrição é o fato de a equipe ser formada por apenas dois desenvolvedores, que ficaram responsáveis tanto pela parte de projeto do sistema, quanto pela administração do banco de dados e pela implementação do sistema.
-2.2 Restrições Ambientais e de Tecnologia 
+
+<b>2.2 Restrições Ambientais e de Tecnologia</b>
 Pelo fato de a Federação não poder bancar os custos da compra de ambientes integrados para desenvolvimento e sistemas de gerenciamento de banco de dados proprietários, a implementação do sistema proposto deverá ser baseada em software livre. 
-2.3 Restrições de Entrega e Implantação 
+
+<b>2.3 Restrições de Entrega e Implantação</b> 
 Deve-se preferencialmente optar pela utilização de um SGBD embarcado, evitando assim que o usuário tenha necessidade de instalar e configurar o mesmo além da própria instalação da aplicação.
 
 <h3><b>3. RISCOS</b></h3>
-3.1 Riscos Tecnológicos 
+<b>3.1 Riscos Tecnológicos</b> 
 O principal risco é a migração de dados, sujeita a conflitos de generalização (quando um atributo ou classe assume valor de muitos atributos ou representa várias classes em outro banco de dados) e conflitos de tipos de dados (um tipo de dado difere de outro tipo de dado do atributo com mesmo significado em outro banco de dados). A aplicação atual é totalmente baseada no Microsoft Access que é uma tecnologia proprietária. O Sistema proposto deverá utilizar um Sistema Gerenciador de Banco de Dados (SGBD) livre que melhor se adeque ao problema. As adaptações podem representar também riscos no que diz respeito ao prazo de entrega. 
-3.2 Riscos de Habilidades e Recursos 
+
+<b>3.2 Riscos de Habilidades e Recursos</b>
 Apesar do time de desenvolvedores ter familiaridade com Java, existe o fato de não terem antes executado migração de dados de tabelas não normalizadas.
 
 <h3><b>4. Requisitos Funcionais</b></h3>
-4.1 Funcionalidades Principais 
-4.1.1 Características Essenciais 
+<b>4.1 Funcionalidades Principais</b>
+<b>4.1.1 Características Essenciais</b>
 • Cadastro de Alunos (Inserção, Atualização, Busca e Deleção) 
 • Cadastro de Professores (Inserção, Atualização, Busca e Deleção) 
 • Cadastro de Entidades (Inserção, Atualização, Busca e Deleção) 
-4.1.2 Características de Alto Valor 
+<b>4.1.2 Características de Alto Valor</b>
 • Emissão de relatórios de Alunos, Entidades e Professores 
 • Emissão da Carteira de Filiado 
-• Relatório de aniversariantes do mês 
-4.2 Atores 
-<a href="https://imgur.com/NsqVzX6"><img src="https://i.imgur.com/NsqVzX6.png" title="source: imgur.com" /></a>
-4.2.1 Ator: Secretário
+• Relatório de aniversariantes do mês
+  
+<table>
+         <b>4.2 Atores</b>
+<tr>
+        <th><b>Nome do Ator</b></th>
+        <th><b>Descrição</b></th>
+</tr>
+<tr>
+        <th>Secretário</th>
+        <th>Responsável pela utilização direta do sistema, cadastrando aluno, professores, entidades e emitindo carteira de filiados.</th>
+</tr>
+<tr>
+        <th>Professor </th>
+        <th>Informa seus dados para que o Secretário possa cadastrá-lo; 
+Recebe a carteira de filiado gerada pelo sistema.</th>
+</tr>
+<tr>
+        <th>Aluno</th>
+        <th>Informa seus dados para que o Secretário possa cadastrá-lo; 
+Recebe a carteira de filiado gerada pelo sistema.</th>
+</tr>
+
+</table>
+<b>4.2.1 Ator: Secretário</b>
 Esta pessoa é responsável pela utilização direta do sistema, cadastrando alunos, professores, entidades e emitindo carteira de filiados. 
 A esta pessoa não é necessário ter um alto grau de escolaridade, bastando um grau equivalente ao Ensino Médio. Mas é preciso que tenha familiaridade com o sistema operacional Microsoft Windows, além de habilidades de digitação. Esta pessoa será treinada para utilizar o sistema.
-4.2.2 Ator: Professor
+
+<b>4.2.2 Ator: Professor</b>
 Esta pessoa não irá interagir diretamente com o sistema. É responsável por informar os dados para que o Secretário possa cadastrá-lo no sistema e receber a carteira assim gerada.
-4.2.3 Ator: Aluno
+
+<b>4.2.3 Ator: Aluno</b>
 Esta pessoa não irá interagir diretamente com o sistema. É responsável por informar os dados para que o Secretário possa cadastrá-lo no sistema e receber a carteira assim gerada.
-4.3 Casos de Uso 
-<a href="https://imgur.com/kU4gUwA"><img src="https://i.imgur.com/kU4gUwA.png" title="source: imgur.com" /></a>
-4.4 Aplicações 
-<a href="https://imgur.com/QAsY8st"><img src="https://i.imgur.com/QAsY8st.png" title="source: imgur.com" /></a>
-4.5 Requisitos detalhados de Casos de Uso
-4.5.1 FPIJ-App – Requisitos
-Esta seção lista todos os requisitos detalhados para FPIJ-App
-<a href="https://imgur.com/ngncAeW"><img src="https://i.imgur.com/ngncAeW.png" title="source: imgur.com" /></a>
+  
+<table>
+         <b>4.3 Casos de Uso</b>
+<tr>
+        <th><b>Nome do Caso de Uso</b></th>
+        <th><b>Prioridade</b></th>
+        <th><b>Nº</b></th>
+        <th><b>Descrição</b></th>
+</tr>
+<tr>
+        <th>Adicionar Aluno</th>
+        <th>E</th>
+        <th>1</th>
+        <th>Este caso de uso permite ao Secretário adicionar um novo aluno no sistema</th>
+</tr>
+<tr>
+        <th>Atualizar Aluno</th>
+        <th>E</th>
+        <th>2</th>
+        <th>Este caso de uso permite ao Secretário atualizar os dados de um aluno</th>
+</tr>
+<tr>
+        <th>Apagar Aluno</th>
+        <th>E</th>
+        <th>3</th>
+        <th>Este caso de uso permite ao Secretário apagar do sistema o registro de um aluno</th>
+</tr>
+<tr>
+        <th>Buscar Aluno</th>
+        <th>E</th>
+        <th>4</th>
+        <th>Este caso de uso permite ao Secretário buscar dados de alunos a partir de seu número de registro</th>
+</tr>
+<tr>
+        <th>Adicionar Professor</th>
+        <th>E</th>
+        <th>5</th>
+        <th>Este caso de uso permite ao Secretário adicionar um novo professor no sistema</th>
+</tr>
+<tr>
+        <th>Atualizar Professor</th>
+        <th>E</th>
+        <th>6</th>
+        <th>Este caso de uso permite ao Secretário atualizar os dados de um professor</th>
+</tr>
+<tr>
+        <th>Apagar Professor</th>
+        <th>E</th>
+        <th>7</th>
+        <th>Este caso de uso permite ao Secretário apagar do sistema o registro de um professor</th>
+</tr>
+<tr>
+        <th>Buscar Professor</th>
+        <th>E</th>
+        <th>8</th>
+        <th>Este caso de uso permite ao Secretário buscar dados de professor a partir de seu número de registro</th>
+</tr>
+<tr>
+        <th>Adicionar Entidade</th>
+        <th>E</th>
+        <th>9</th>
+        <th>Este caso de uso permite ao Secretário adicionar uma nova entidade no sistema</th>
+</tr>
+<tr>
+        <th>Atualizar Entidade</th>
+        <th>E</th>
+        <th>10</th>
+        <th>Este caso de uso permite ao Secretário atualizar os dados de uma entidade</th>
+</tr>
+<tr>
+        <th>Apagar Entidade/th>
+        <th>E</th>
+        <th>11</th>
+        <th>Este caso de uso permite ao Secretário apagar do sistema o registro de uma entidade</th>
+</tr>
+<tr>
+        <th>Buscar Entidade</th>
+        <th>E</th>
+        <th>12</th>
+        <th>Este caso de uso permite ao Secretário buscar dados de uma entidade a partir de seu CNPJ</th>
+</tr>
+<tr>
+        <th>Emitir Relatórios</th>
+        <th>H</th>
+        <th>13</th>
+        <th>Permite emitir relatórios referentes a Alunos, Professores e Entidades </th>
+</tr>
+<tr>
+        <th>Emitir de Carteira de Filiado</th>
+        <th>H</th>
+        <th>14</th>
+        <th>Permite emissão de primeira ou segunda via da carteira de filiado(Professor ou Aluno)</th>
+</tr>
+<tr>
+        <th>Relatório de aniversariantes do mês</th>
+        <th>H</th>
+        <th>15</th>
+        <th>Permite a emissão de relatório do filiados que aniversariam no mês corrente</th>
+</tr>
+
+</table>
+  
+<table>
+         <b>4.4 Aplicações</b>
+<tr>
+        <th><b>Nome da Aplicação</b></th>
+        <th><b>Descrição</b></th>
+        <th><b>Casos de Uso</b></th>
+</tr>
+<tr>
+        <th>FPIJ-App</th>
+        <th>Aplicação desktop para gerenciar as  transações de inserção, edição, busca e deleção de Filiados e Entidades.</th>
+        <th>Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15</th>
+</tr>
+
+</table>
+
+<b>4.5 Requisitos detalhados de Casos de Uso</b>
+
+  
+<table>
+         <b>4.5.1 FPIJ-App – Requisitos</b><br>Esta seção lista todos os requisitos detalhados para FPIJ-App
+<tr>
+        <th><b>Cód. do Requisito </b></th>
+        <th><b>Descrição</b></th>
+</tr>
+<tr>
+        <th>E1-1</th>
+        <th>O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Alunos</th>
+
+</tr>
+<tr>
+        <th>E2-1</th>
+        <th>O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Professores</th>
+
+</tr>
+<tr>
+        <th>E3-1</th>
+        <th>O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Entidades</th>
+
+</tr>
+</table>
+
 <h3><b>5. Requisitos Não-Funcionais</b></h3>
-<a href="https://imgur.com/F1yAvUt"><img src="https://i.imgur.com/F1yAvUt.png" title="source: imgur.com" /></a>
+
+  
+<table>
+         Este Sistema não demanda grande capacidade de processamento
+<tr>
+        <th><b>Cód. do Requisito </b></th>
+        <th><b>Descrição</b></th>
+</tr>
+<tr>
+        <th>E1-101</th>
+        <th>jklç</th>
+
+</tr>
+<tr>
+
+</table>
