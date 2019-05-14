@@ -9,7 +9,16 @@ Durante as entrevistas foram encontrados os seguintes Stakeholders:
 • Presidente da Federação Piauiense de Judô;
 • Secretário da Federação Piauiense de Judô;
 • Os atletas e professores filiados à Federação;
+
 1.4 Acrônimos e Abreviações
+|Acrônimos/Abreviação          |Termo Expandido|
+|:---------------------------:|:-----------------------------------:|
+|FPIJ                         |Federação Piauiense de Judô do Piauí |
+|SGBD                         |Sistema Gerenciador de Banco de Dados|
+|RF                           |Requisito Funcional                  |
+|Banco de Dados Embarcado     |Banco de dados embutido na aplicação, sem a necessidade de uma instalação à parte|
+
+
 <a href="https://imgur.com/eioPS0I"><img src="https://i.imgur.com/eioPS0I.png" title="source: imgur.com" /></a>
 
 <h3><b>2. RESTRIÇÕES</b></h3>
