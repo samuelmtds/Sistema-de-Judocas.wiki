@@ -1,1 +1,96 @@
-GUIGUIS ALTERAR, PQ O HTML CHORA E CSS GRITA ENQUANTO ISSO O JAVASCRIPT SE SUICIDA
+<h3>HISTÓRICO DE REVISÕES</h3>
+<table>
+<tr>
+        <th><b>Data</b></th>
+        <th><b>Versão</b></th>
+        <th><b>Autor</b></th>
+        <th><b>Revisão</b></th>
+</tr>
+<tr>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+<tr>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+</tr>
+<tr>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+</tr>
+<tr>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+</tr>
+</table>
+<h3><b>REVISÕES DE DOCUMENTO</b></h3>
+<table>
+<tr>
+        <th><b>Data</b></th>
+        <th><b>Versão</b></th>
+        <th><b>Nome do Revisor</b></th>
+        <th><b>Informações para Contato</b></th>
+</tr>
+<tr>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+<tr>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+</tr>
+<tr>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+</tr>
+<tr>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+</tr>
+</table>
+<h3><b>REVISÕES DE DOCUMENTO</b></h3>
+<table>
+<tr>
+        <th><b>Data</b></th>
+        <th><b>Versão</b></th>
+        <th><b>Nome</b></th>
+        <th><b>Informações para Contato</b></th>
+</tr>
+<tr>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+<tr>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+</tr>
+<tr>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+</tr>
+<tr>
+        <th></th>
+        <th></th>
+        <th></th>
+        <th></th>
+</tr>
+</table>
