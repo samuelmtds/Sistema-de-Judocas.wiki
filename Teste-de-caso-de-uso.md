@@ -50,4 +50,26 @@
         <th>Sim</th>
 </tr>
 
+<tr>
+        <th>Ação</th>
+        <th>Cadastro confirmado?</th>
+        <th>Sim</th>
+        <th>Não</th>
+        <th>Não</th>
+</tr>
+<tr>
+        <th>Ação</th>
+        <th>Corrigie dados ?</th>
+        <th>.</th>
+        <th>Sim</th>
+        <th>Sim</th>
+</tr>
+<tr>
+        <th>Ação</th>
+        <th>Preencheu os campos vazios ?</th>
+        <th>.</th>
+        <th>.</th>
+        <th>Sim</th>
+</tr>
+
 </table>
