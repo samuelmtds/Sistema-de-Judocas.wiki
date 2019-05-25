@@ -71,5 +71,12 @@
         <th>.</th>
         <th>Sim</th>
 </tr>
-
 </table>
+<h1>Especificações</h1>
+<p>Deve estar com a aplicação iniciada</p>
+<p>Possuir as informações do aluno</p>
+
+<h1>Procedimentos</h1>
+<ol>1 - Clicar em "Cadastrar aluno"</ol>
+<ol>2 - Inserir dados do aluno</ol>
+<ol>3 - Clicar em "confirmar"</ol>
