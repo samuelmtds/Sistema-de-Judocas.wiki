@@ -80,3 +80,21 @@
 <ol>1 - Clicar em "Cadastrar aluno"</ol>
 <ol>2 - Inserir dados do aluno</ol>
 <ol>3 - Clicar em "confirmar"</ol>
+
+<h1>Valores</h1>
+<table>
+       <tr>
+           <th>.</th>
+           <th>.</th>
+           <th>.</th>
+       </tr>
+</table>
+
+<h1>Resultados</h1>
+<table>
+       <tr>
+           <th>.</th>
+           <th>.</th>
+           <th>.</th>
+       </tr>
+</table>
